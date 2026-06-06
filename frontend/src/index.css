@@ -1,0 +1,12 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@keyframes card-shine {
+  0%   { transform: translateX(-130%) skewX(-15deg); }
+  100% { transform: translateX(230%) skewX(-15deg); }
+}
+
+.card-shine-sweep {
+  animation: card-shine 2.6s linear infinite;
+}

@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+python-multipart
+pypdf
+img2pdf
+PyMuPDF
+Pillow
+docx2txt
+pikepdf
+pytesseract
+pdf2image
